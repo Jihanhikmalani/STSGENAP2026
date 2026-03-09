@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data Guru</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <div class="container">
+  <h1>Data Guru</h1>
+  
+  <a href="index.html">DataGuru</a>
+  <br />
+    <a href="tambah.html" class="button">Tambah Data Guru</a>
+      <table>
+      <thead>
+        <tr>
+         <th>NIP</th>
+          <th>Nama</th>
+          <th>Jeniskelamin</th>
+          <th>Tgllahir</th>
+          <th>Mapel</th>
+          <th>Alamat</th>
+          <th>Notlpon</th>
+          <th>Email</th>
+          <th>Pendidikan trakhir</th>
+        </tr>
+      </thead>
+      <tbody id="tabelData"></tbody>
+      </table>
+  </div>
+  
+  <script type="module">
+    import {tampilkanDataGuru} from './main.js'
+    
+    tampilkanDataGuru()
+  </script>
+  
+  
+</body>
+</html>

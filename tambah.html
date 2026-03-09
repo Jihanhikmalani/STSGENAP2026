@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>tambah</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <h1>form tambah data guru</h1>
+    
+    <form id="formTambah">
+    
+      <label>Nip</label>
+      <input type="text" id="nip" />
+      
+      <label>Nama</label>
+      <input type="text" id="nama" />
+      
+      <label>Jeniskelamin</label>
+
+    <select name="jeniskelamin" id="jeniskelamin">
+        <option value="perempuan">perempuan</option>
+        <option value="lakilaki">lakilaki</option>
+        
+      </select>
+    
+    <label>Tgllahir</label>
+    <input type="text" id="tgllahir"/>
+    
+     <label>Mapel</label>
+    <input type="text" id="mapel"/>
+    
+    <label>Alamat</label>
+    <input type="text" id="alamat" />
+    
+    <label>Notlpn</label>
+    <input type="text" id="notlpn"  />
+    
+    <label>Email</label>
+    <input type="text" id="email" />
+    
+    <label>Pendidikan terakhir</label>
+    <input type="text" id="pendidikan-terakhir" />
+    
+    
+    
+      <button id="tombol" type="submit">simpan</button>
+    <a href="daftar.html">dafta.html</a>
+    </form>
+  </div>
+  
+  <script type="module">
+    import { tambahDataGuru } from './main.js'
+    
+    //mengirimkan data siswa dari form
+    const formTambah = document.getElementById('formTambah')
+    
+    //event ketika form disubmit
+    formTambah.addEventListener('submit', function(e) {
+      //mencegah reload halaman
+      e.preventDefault()
+      
+      //eksekusi fungsi tambah data siswa
+      tambahDataGuru()
+    })
+  </script>
+</body>
+
+</html>

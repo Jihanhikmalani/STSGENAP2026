@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ubah data guru</title>
+  
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+    <h1>form ubah data guru</h1>
+    
+    <form id="formUbah">
+      <label>NIP</label>
+      <input type="text" id="NIP" />
+      
+      <label>Nama</label>
+      <input type="text" id="Nama" />
+      
+      <label>Jeniskelamin</label>
+      <input type="text" id="Jeniskelamin" />
+      
+      <label>Tgllahir</label>
+      <input type="text" id="Tgllahir" />
+      
+      <label>Mapel</label>
+      <input type="text" id="Mapel" />
+      
+      <label>Alamat</label>
+      <input type="text" id="Alamat" />
+      
+      <label>Notlpn</label>
+      <input type="text" id="Notlpn" />
+      
+      <label>Email</label>
+      <input type="text" id="Email" />
+      
+      <label>Pendidikan terakhir</label>
+      <input type="text" id="Pendidikan-terakhir">
+
+      
+      
+      
+      
+      </select>
+      <button id="tombol" type="submit">simpan</button>
+      
+    </form>
+    <a href="daftar.html">data guru</a>
+  </div>
+  
+    <script type="module">
+    import { ambilDataGuru, ubahDataGuru } from './main.js'
+    
+    // mengambil id dari URL 
+    const urlParams = new URLSearchParams (window.location.search)
+    const idDataGuru = urlParams.get('id')
+    console.log(idDataGuru)
+    
+    // mengisi form dengan data siswa yang diambil dari Firestore
+    const data guru = await ambilDataGuru (idBarang)
+    console.log(idDataGuru)
+    
+    document.getElementById('nip').value = guru.nip
+    document.getElementById('nama').value = guru.nama
+    document.getElementById('jeniskelamin').value = guru.jeniskelamin
+    document.getElementById('tgllahir').value = guru.tgllahir
+    document.getElementById('mapel').value = guru.mapel
+    document.getElementById('alamat').value = guru.alamat
+    document.getElementById('notlpn').value = guru.notlpn
+    document.getElementById('email').value = guru.email
+    document.getElementById('pendidikan-terakhir').value = guru.pendidikanterakhir
+    
+    
+    const formUbah = document.getElementById('formUbah')
+    
+    formUbah.addEventListener('submit', function (e) {
+      // mencegah reload halaman
+      e.preventDefault()
+    
+    const nip = document.getElementById('NIP').value
+    const nama = document.getElementById('Nama').value
+    const jeniskelamin = document.getElementById('Jeniskelamin').value
+    const tgllahir = document.getElementById('Tgllahir').value 
+    const mapel = document.getElementById('Mapel').value
+    const amat = document.getElementById('Alamat').value
+    const notlpn = document.getElementById('Notlpn').value
+    const email = document.getElementById('Email').value
+    const pendidkan terakhir = document.getElementById('Pendidikan-Terakhir').value
+    
+    
+    // eksekusi fungsi ubah data siswa 
+    ubahDataGuru(idguru, nip, nama, jeniskelamin, tgllahir, mapel, alamat, notlpn, email, pendidikanterakhir)
+    })
+    </script>
+</body>
+</html>
