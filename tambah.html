@@ -10,61 +10,57 @@
 
 <body>
   <div class="container">
-    <h1>form tambah data guru</h1>
-    
+    <h1>Form tambah data</h1>
     <form id="formTambah">
-    
-      <label>Nip</label>
+      
+      
+      <label> NIP</label>
       <input type="text" id="nip" />
       
-      <label>Nama</label>
+      <label> Nama</label>
       <input type="text" id="nama" />
       
       <label>Jeniskelamin</label>
-
-    <select name="jeniskelamin" id="jeniskelamin">
+      <select name="jeniskelamin" id="jeniskelamin">
         <option value="perempuan">perempuan</option>
-        <option value="lakilaki">lakilaki</option>
+        <option value="laki-laki">laki-laki</option>
         
       </select>
-    
-    <label>Tgllahir</label>
-    <input type="text" id="tgllahir"/>
-    
-     <label>Mapel</label>
-    <input type="text" id="mapel"/>
-    
-    <label>Alamat</label>
-    <input type="text" id="alamat" />
-    
-    <label>Notlpn</label>
-    <input type="text" id="notlpn"  />
-    
-    <label>Email</label>
-    <input type="text" id="email" />
-    
-    <label>Pendidikan terakhir</label>
-    <input type="text" id="pendidikan-terakhir" />
-    
-    
-    
+      
+      <label>Tggllahir</label>
+      <input type="text" id="tgllahir" />
+      
+      <label>Mapel</label>
+      <input type="text" id="mapel"/>
+      
+      <label>Alamat</label>
+      <input type="text" id="alamat"/>
+      
+      <label>Notlpn</label>
+      <input type="text" id="notlpn"/>
+      
+      <label>Email</label>
+      <input type="text" id="email" />
+      
+      <label>Pendidikan terakhir</label>
+      <input type="text" id="pendidikanterakhir"/>
+      
       <button id="tombol" type="submit">simpan</button>
-    <a href="daftar.html">dafta.html</a>
+      <a href="daftar.html">Data Guru</a>
     </form>
   </div>
   
   <script type="module">
     import { tambahDataGuru } from './main.js'
     
-    //mengirimkan data siswa dari form
+    //mengirimkan data barang ke form
     const formTambah = document.getElementById('formTambah')
     
-    //event ketika form disubmit
+    //event ketika form disumbit
     formTambah.addEventListener('submit', function(e) {
-      //mencegah reload halaman
+      //pencegah reload halaman
       e.preventDefault()
       
-      //eksekusi fungsi tambah data siswa
       tambahDataGuru()
     })
   </script>

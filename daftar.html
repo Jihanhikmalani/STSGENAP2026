@@ -7,38 +7,40 @@
   <title>Data Guru</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
   
   <div class="container">
-  <h1>Data Guru</h1>
-  
-  <a href="index.html">DataGuru</a>
-  <br />
-    <a href="tambah.html" class="button">Tambah Data Guru</a>
-      <table>
+    
+    <h1>Data Guru</h1>
+    <a href="index.html">Beranda</a>
+    <br />
+    <a href="tambah.html" class="button"> Tambah Data</a>
+    <table>
       <thead>
         <tr>
-         <th>NIP</th>
+          <th>NIP</th>
           <th>Nama</th>
           <th>Jeniskelamin</th>
-          <th>Tgllahir</th>
+          <th>Tgllhir</th>
           <th>Mapel</th>
           <th>Alamat</th>
-          <th>Notlpon</th>
+          <th>Notlpn</th>
           <th>Email</th>
-          <th>Pendidikan trakhir</th>
+          <th>Pendidikan teakhir</th>
+          <th>Aksi</th>
         </tr>
       </thead>
       <tbody id="tabelData"></tbody>
-      </table>
+    </table>
   </div>
   
-  <script type="module">
-    import {tampilkanDataGuru} from './main.js'
+    <script type="module">
+    import {tampilkanDaftarGuru} from './main.js'
     
-    tampilkanDataGuru()
+    tampilkanDaftarGuru()
   </script>
-  
-  
+
 </body>
+
 </html>

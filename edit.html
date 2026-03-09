@@ -4,97 +4,97 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ubah data guru</title>
+  <title>Ubah Data Guru</title>
   
-    <link rel="stylesheet" href="style.css">
+  
+  <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
-    <div class="container">
-    <h1>form ubah data guru</h1>
-    
+  <div class="container">
+    <h1>Form ubah Data</h1>
     <form id="formUbah">
-      <label>NIP</label>
-      <input type="text" id="NIP" />
+
+            <label> NIP</label>
+      <input type="text" id="nip" />
       
-      <label>Nama</label>
-      <input type="text" id="Nama" />
+      <label> Nama</label>
+      <input type="text" id="nama" />
       
       <label>Jeniskelamin</label>
-      <input type="text" id="Jeniskelamin" />
+      <select name="jeniskelamin" id="jeniskelamin">
+        <option value="perempuan">perempuan</option>
+        <option value="laki-laki">laki-laki</option>
+        
+      </select>
       
-      <label>Tgllahir</label>
-      <input type="text" id="Tgllahir" />
+      <label>Tggllahir</label>
+      <input type="text" id="tgglahir" />
       
       <label>Mapel</label>
-      <input type="text" id="Mapel" />
+      <input type="text" id="mapel"/>
       
       <label>Alamat</label>
-      <input type="text" id="Alamat" />
+      <input type="text" id="alamat"/>
       
       <label>Notlpn</label>
-      <input type="text" id="Notlpn" />
+      <input type="text" id="notlpn"/>
       
       <label>Email</label>
-      <input type="text" id="Email" />
+      <input type="text" id="email" />
       
       <label>Pendidikan terakhir</label>
-      <input type="text" id="Pendidikan-terakhir">
-
+      <input type="text" id="pendidikanterakhir"/>
       
       
-      
-      
-      </select>
+        
       <button id="tombol" type="submit">simpan</button>
-      
+      <a href="daftar.html">Data Guru</a>
     </form>
-    <a href="daftar.html">data guru</a>
   </div>
   
-    <script type="module">
+  <script type="module">
     import { ambilDataGuru, ubahDataGuru } from './main.js'
     
-    // mengambil id dari URL 
-    const urlParams = new URLSearchParams (window.location.search)
-    const idDataGuru = urlParams.get('id')
-    console.log(idDataGuru)
+    //mengambil id dari url
+    const urlParams = new URLSearchParams(window.location.search)
+    const idGuru = urlParams.get('id')
+    console.log(idGuru)
+    //mengisi form dengan data barang yang diambil dari firebase 
     
-    // mengisi form dengan data siswa yang diambil dari Firestore
-    const data guru = await ambilDataGuru (idBarang)
-    console.log(idDataGuru)
+    const guru = await ambilDataGuru(idGuru)
+    console.log(guru)
     
     document.getElementById('nip').value = guru.nip
     document.getElementById('nama').value = guru.nama
     document.getElementById('jeniskelamin').value = guru.jeniskelamin
-    document.getElementById('tgllahir').value = guru.tgllahir
+    document.getElementById('tgllahir').value 
+    = guru.tgllahir
     document.getElementById('mapel').value = guru.mapel
-    document.getElementById('alamat').value = guru.alamat
+    document.getElementById('alamat').value =guru.alamat
     document.getElementById('notlpn').value = guru.notlpn
     document.getElementById('email').value = guru.email
-    document.getElementById('pendidikan-terakhir').value = guru.pendidikanterakhir
-    
-    
+    document.getElementById('pendidikanterakhir').value = guru.pendidikanterakhir
     const formUbah = document.getElementById('formUbah')
     
-    formUbah.addEventListener('submit', function (e) {
-      // mencegah reload halaman
+    formUbah.addEventListener('submit', function(e) {
       e.preventDefault()
-    
-    const nip = document.getElementById('NIP').value
-    const nama = document.getElementById('Nama').value
-    const jeniskelamin = document.getElementById('Jeniskelamin').value
-    const tgllahir = document.getElementById('Tgllahir').value 
-    const mapel = document.getElementById('Mapel').value
-    const amat = document.getElementById('Alamat').value
-    const notlpn = document.getElementById('Notlpn').value
-    const email = document.getElementById('Email').value
-    const pendidkan terakhir = document.getElementById('Pendidikan-Terakhir').value
-    
-    
-    // eksekusi fungsi ubah data siswa 
-    ubahDataGuru(idguru, nip, nama, jeniskelamin, tgllahir, mapel, alamat, notlpn, email, pendidikanterakhir)
+      
+      const nip = document.getElementById('nip').value
+      const nama = document.getElementById('nama').value
+      const jeniskelamin = document.getElementById('jeniskelamin').value 
+      const tgllahir = document.getElementById('tgllahir').value 
+      const mapel = document.getElementById('mapel').value
+      const alamat = document.getElementById('alamat').value 
+      const notlpn = document.getElementById('notlpn').value 
+      const email = document.getElementById('email').value 
+      const pendidikanterakhir = document.getElementById('pendidikanterakhir')
+      
+      ubahDataGuru(idGuru,nip,nama,jeniskelamin,tgllahir,mapel,alamat,notlpn,email,pendidikanterakhir)
+      
     })
-    </script>
+  </script>
+  
 </body>
+
 </html>
